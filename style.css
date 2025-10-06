@@ -1,0 +1,131 @@
+/* HEADER */
+.app-header {
+  text-align: center;
+  margin-bottom: 20px;
+  background: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #ff6f61;
+  margin-bottom: 5px;
+}
+
+.app-header p {
+  font-size: 1rem;
+  color: #555;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  
+  background-color: #f0f0f0;
+	background-image: url("cat.webp");
+  background-repeat:repeat;
+  background-attachment: fixed;
+  background-position: center; 
+  font-family: 'Times New Roman', sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #ff6f61;
+}
+
+.card-stack {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card {
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;              /* use flexbox for easy centering */
+  justify-content: center;    /* center horizontally */
+  align-items: center;        /* align vertically (if needed) */
+  gap: 20px;                  /* even space between buttons */
+}
+
+button {
+  padding: 20px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button.like {
+  background-color: #f07398;
+  color: #fff;
+}
+
+button.dislike {
+  background-color: #2b2626;
+  color: #333;
+}
+
+
+.summary {
+  margin-top: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+.liked-cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.liked-cats img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
